@@ -7,12 +7,11 @@ Security analyst in training with **8 years at Amazon**, including 4 years in AW
 ## Featured projects
 | Project | Focus |
 |---|---|
-| [Detecting Disabled Windows Event Logging](../../car-2022-03-001-detection) | Sysmon, Windows Security Events, MITRE ATT&CK T1562.002 |
-| [Network Intrusion Detection Lab](../../suricata-elk-ids-lab) | Suricata rules, Elasticsearch, Kibana |
-| [Memory Forensics with Volatility 3](../../memory-forensics-volatility3) | Process, DLL and network analysis |
-| [Disk Forensics: NIST Hacking Case](../../disk-forensics-hacking-case) | FTK Imager, Registry Explorer, RegRipper |
-| [Email Header & Phishing Analysis](../../email-header-phishing-analysis) | SPF, DKIM, DMARC, browser forensics |
-| [ML Web Attack Detection](../../cicids2017-attack-detection) | Python, scikit-learn, Random Forest |
+| [Detecting Disabled Windows Event Logging](https://github.com/aiswaryashyamsundar/detection-engineering-mitre-attack) | Sysmon, Windows Security Events, MITRE ATT&CK T1562.002 |
+| [Network Intrusion Detection Lab](https://github.com/aiswaryashyamsundar/network-intrusion-detection-suricata-elk) | Suricata rules, Elasticsearch, Kibana |
+| [Email Malware Detection Pipeline](https://github.com/aiswaryashyamsundar/email-malware-detection-pipeline) | Postfix, MISP, YARA, Random Forest, Elastic |
+| [Vulnerability Assessment Lab](https://github.com/aiswaryashyamsundar/vulnerability-assessment-lab) | OpenVAS, Nikto, CVSS prioritization |
+| [Digital Forensics Investigation](https://github.com/aiswaryashyamsundar/digital-forensics-investigation) | FTK Imager, Registry Explorer, RegRipper |
 
 ## Tools
 **SIEM & detection:** Splunk, Elastic/Kibana, Suricata, Sysmon, YARA, MISP
