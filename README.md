@@ -1,28 +1,29 @@
-# Hi, I'm Aiswarya (Aish) Shyam Sundar 👋
+# Hi, I'm Aiswarya Shyam Sundar👋
 
-Cybersecurity & Threat Management graduate (Seneca Polytechnic) with 8 years of prior experience at Amazon, including AWS Trust & Safety. I bring an investigation and risk background into hands-on cybersecurity - building detection pipelines, writing detection rules and analyzing threats in the lab.
+Security analyst in training with **8 years at Amazon**, including 4 years in AWS Trust & Safety investigating phishing, spam and fraud as a Tier 3 escalation point. Completing the **Cybersecurity & Threat Management** graduate certificate at Seneca Polytechnic (4.0 GPA, President's Honour List). Based in Toronto.
 
-- 🔭 Completing my Cybersecurity & Threat Management graduate certificate (4.0/4.0 GPA, President's Honour List)
-- 🛡️ Focused on security operations, detection engineering and threat investigation
-- 📍 Toronto, ON - available from January 2027
-- 🎓 Working toward CompTIA Security+
+**Open to:** SOC Analyst | Security Operations | Incident Response | Threat Detection | GRC & Risk
 
-## Skills
+## Featured projects
+| Project | Focus |
+|---|---|
+| [Detecting Disabled Windows Event Logging](../../car-2022-03-001-detection) | Sysmon, Windows Security Events, MITRE ATT&CK T1562.002 |
+| [Network Intrusion Detection Lab](../../suricata-elk-ids-lab) | Suricata rules, Elasticsearch, Kibana |
+| [Memory Forensics with Volatility 3](../../memory-forensics-volatility3) | Process, DLL and network analysis |
+| [Disk Forensics: NIST Hacking Case](../../disk-forensics-hacking-case) | FTK Imager, Registry Explorer, RegRipper |
+| [Email Header & Phishing Analysis](../../email-header-phishing-analysis) | SPF, DKIM, DMARC, browser forensics |
+| [ML Web Attack Detection](../../cicids2017-attack-detection) | Python, scikit-learn, Random Forest |
 
-**Security Monitoring & Detection:** SIEM (Suricata, ELK/Kibana), writing detection rules, log and network traffic analysis, Sysmon, MITRE ATT&CK
-**Threat & Vulnerability Analysis:** Vulnerability assessment (Nmap, OpenVAS, Metasploit, Burp Suite), OWASP Top 10, threat investigation
-**Systems & Cloud:** Windows, Linux, AWS (IAM, CloudTrail, CloudWatch), VMware
-**Scripting & Tools:** Python, Bash, SQL, Git, Jira
+## Tools
+**SIEM & detection:** Splunk, Elastic/Kibana, Suricata, Sysmon, YARA, MISP
+**Forensics:** Wireshark, FTK Imager, Autopsy, Volatility 3, Registry Explorer, RegRipper, KAPE
+**Offensive & scanning:** Kali Linux, Nmap, Metasploit, Burp Suite, OpenVAS, Nikto
+**Scripting & cloud:** PowerShell, Python (pandas, scikit-learn), AWS
+**Frameworks:** MITRE ATT&CK, NIST SP 800-61, PCI DSS, PIPEDA
 
-## Featured Projects
+## Certifications
+- CompTIA Security+ (in progress)
+- AWS Academy Cloud Security Foundations (2026)
+- Cisco Introduction to Cybersecurity (2026)
 
-- **[Network Intrusion Detection (Suricata + ELK)](https://github.com/aiswaryashyamsundar/network-intrusion-detection-suricata-elk)** - Multi-VM IDS lab with custom detection rules and Kibana dashboards
-- **[Detection Engineering (MITRE ATT&CK)](https://github.com/aiswaryashyamsundar/detection-engineering-mitre-attack)** - Emulated and detected an ATT&CK technique using Sysmon
-- **[Email Malware Detection Pipeline (Capstone)](https://github.com/aiswaryashyamsundar/email-malware-detection-pipeline)** - Team-led detection and quarantine pipeline with threat intelligence and centralized logging
-- **[Vulnerability Assessment & Penetration Testing](https://github.com/aiswaryashyamsundar/vulnerability-assessment-lab)** - Controlled-lab host discovery, exploitation, and remediation reporting
-- **[Digital Forensics Investigation](https://github.com/aiswaryashyamsundar/digital-forensics-investigation)** - Disk-image investigation and timeline reconstruction
-
-## Connect
-
-- LinkedIn: https://www.linkedin.com/in/aiswaryashyamsundar-toronto
-- Email: aiswaryashyamsundar@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/aiswaryashyamsundar-toronto) · aiswaryashyamsundar@gmail.com
