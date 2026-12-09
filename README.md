@@ -12,6 +12,9 @@ Security analyst in training with **8 years at Amazon**, including 4 years in AW
 | [Email Malware Detection Pipeline](https://github.com/aiswaryashyamsundar/email-malware-detection-pipeline) | Postfix, MISP, YARA, Random Forest, Elastic |
 | [Vulnerability Assessment Lab](https://github.com/aiswaryashyamsundar/vulnerability-assessment-lab) | OpenVAS, Nikto, CVSS prioritization |
 | [Digital Forensics Investigation](https://github.com/aiswaryashyamsundar/digital-forensics-investigation) | FTK Imager, Registry Explorer, RegRipper |
+| [Memory Forensics with Volatility 3](https://github.com/aiswaryashyamsundar/memory-forensics-volatility3) | Process, DLL and network analysis |
+| [Email Header & Phishing Analysis](https://github.com/aiswaryashyamsundar/email-header-phishing-analysis) | SPF, DKIM, DMARC, browser forensics |
+| [ML Web Attack Detection](https://github.com/aiswaryashyamsundar/cicids2017-attack-detection) | Python, scikit-learn, Random Forest |
 
 ## Tools
 **SIEM & detection:** Splunk, Elastic/Kibana, Suricata, Sysmon, YARA, MISP
